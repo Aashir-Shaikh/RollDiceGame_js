@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll Dice Game</title>
+    <link rel="icon" type="image/png" href="./Images/dice-logo.png">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <button class="new-game-btn">🔄 NEW GAME</button>
+        <div class="player-panel active-turn">
+            <h1>PLAYER 1</h1>
+            <div class="total-score" id="player-one-score">0</div>
+            <div class="current-score-box">
+                <p>CURRENT</p>
+                <div class="current-score-value" id="player-one-current">0</div>
+            </div>
+        </div>
+        <div class="player-panel">
+            <h1>PLAYER 2</h1>
+            <div class="total-score" id="player-two-score">0</div>
+            <div class="current-score-box">
+                <p>CURRENT</p>
+                <div class="current-score-value" id="player-two-current">0</div>
+            </div>
+        </div>
+        <div class="game-controls">
+            <img class="dice-image" id="diceImage" src="./Images/dice-1.png">
+            <button class="roll-dice-btn">🎲 ROLL DICE</button>
+            <button class="hold-score-btn">📥 HOLD</button>
+        </div>
+        <div class="leaderboard-box">
+            <div class="leaderboard-title">WIN GAMES</div>
+            <div class="leaderboard-content">
+                <div class="leaderboard-player">
+                    <h4>PLAYER 1</h4>
+                    <div class="leaderboard-score" id="player-one-wins">0</div>
+                </div>
+                <div class="leaderboard-player">
+                    <h4>PLAYER 2</h4>
+                    <div class="leaderboard-score" id="player-two-wins">0</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
